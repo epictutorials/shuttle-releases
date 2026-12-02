@@ -3,6 +3,50 @@
     <channel>
         <title>Shuttle</title>
         <item>
+            <title>0.9.10</title>
+            <pubDate>Wed, 02 Dec 2026 15:24:08 +1300</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.9.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Copying to your Mac</h3>
+<ul>
+<li>Copies now keep the date each photo or video was created. In Finder, Date Created shows when you took it, not when you copied it, and Date Modified matches the original as before.</li>
+<li>Dragging files to Finder now follows Settings › Transfers › “If a name already exists”, just as Copy to Mac does. Before, if the file was already in that folder, Finder quietly saved a second copy with “2” after its name. Now, with Ask each time, Shuttle asks whether to replace it, keep both or skip it. Replace, Keep both and Skip work the same way, for files and for folders.</li>
+</ul>
+<h3>Main window</h3>
+<ul>
+<li>New: View › Show Icon Previews. In list view, photos and videos show a small thumbnail of themselves instead of a plain file icon, as Finder does. It’s on to start with; choose it again to go back to plain icons. Shuttle remembers your choice.</li>
+<li>Thumbnails load as you scroll, starting with the rows on screen, and Shuttle keeps them, so going back to a folder shows them straight away. They wait while a copy is running, so copies stay at full speed.</li>
+</ul>
+<h3>Transfers</h3>
+<ul>
+<li>The Transfers popover now stays open until you close it: click the Transfers button, press Esc or press ⌥⌘P. Before, it closed every time you switched to another app, which made it hard to keep an eye on a long copy with Finder beside Shuttle.</li>
+<li>With keyboard navigation turned on in System Settings, opening Transfers no longer draws a focus ring around the list of files.</li>
+</ul>
+<h3>The shuttle</h3>
+<ul>
+<li>Clicking the floating shuttle to see each file’s details no longer moves the shuttle somewhere else on the screen. It stays where you put it, and the list opens beside it.</li>
+</ul>
+<h3>Notices</h3>
+<ul>
+<li>The “Photos are stored in iCloud” note now goes for good once you click OK, instead of coming back every time you open Shuttle. To see it again, choose Settings › General › Show Notices Again.</li>
+<li>The “Cable looks slow” note still comes back each time, because it’s about the cable plugged in now.</li>
+</ul>
+<h3>Welcome tour</h3>
+<ul>
+<li>The tour’s “Choose how transfers look” step now calls it “the shuttle” and points to Settings › Shuttle, as the rest of Shuttle does.</li>
+</ul>
+]]></description>
+            <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle-0.9.10-11.dmg" length="9746823" type="application/octet-stream" sparkle:edSignature="cRQtPUqGP8KXjPYoCqINYiNrP0TBwd/nP6zHM/31zjbgLQGPkosNCKbGo/l3itYZvkpfvBZd3A0HaUNjH9tgBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle11-10.delta" sparkle:deltaFrom="10" length="1123898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SdsnvOX49+qwn3Ilk/Eo5QTUfUZ+vPvszXfDBtY1ZSspJAxo4EcJClEe/KY7RuHfJcmDiPXWnfhjvh5b9b5zCw=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle11-9.delta" sparkle:deltaFrom="9" length="1534390" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="niscMG6c8L/GPSgt3TDpqMbqsZ51KWTQpltXHbeCVX792zbhjG36EjtrHAxx4rgTfMiiriEHwPJSxXmL5ZSeBg=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle11-8.delta" sparkle:deltaFrom="8" length="1896086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5CuH1aL0FkeSexiU9/T88r8X8gqq4woaVxkjNW2fUUxvq3x7DSflmqGvHCgbK1jSxqrIeYXLIkVKLR8MXjkVBA=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle11-7.delta" sparkle:deltaFrom="7" length="2002438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZqOjgACqqdoq8DyQte2S9UvQjsIwtyJ0P5XrNab1NXAanlWQlCjkyypIUIHZY1rCovJWaxgmxQ1q9vIezkNNDw=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle11-6.delta" sparkle:deltaFrom="6" length="2153730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n6AlGRxMyi8V8zNjOvo5/nJocmgY7kQZRm/ObcrExTw8V5ZpwzYMKqVHOKq9M6dDgOzpwiUtW/apY7BmWQX2Cg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.9</title>
             <pubDate>Mon, 30 Nov 2026 16:03:59 +1300</pubDate>
             <sparkle:version>10</sparkle:version>
@@ -94,27 +138,6 @@
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle9-5.delta" sparkle:deltaFrom="5" length="1608746" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3PTMEvqKKTtBLJUlQVqCyM/Y82Y7sHB3KRpxIraIEUXsbWL651RNYlOFrhGYXSSCIOX/lfEsHU5ItOUVm1r7BA=="/>
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle9-4.delta" sparkle:deltaFrom="4" length="1837966" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oOFjapjjeGe3vYFoP7KXxVmol85tjkD+UUIcSDVGRX9asKxbPt8rWYxoztTy96grxdyL5rRuPXggHdns4Eo0Ag=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.9.7</title>
-            <pubDate>Thu, 26 Nov 2026 08:39:52 +1300</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle-0.9.7-8.dmg" length="9183957" type="application/octet-stream" sparkle:edSignature="YNiopV+4ZptxxcFHKg92DaB8Ijt//OMmee5blbRiGJNMAxDYQ6qkmEInhnA0fV5NiB9WjT3OjKnvXdXuMLPfBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle8-7.delta" sparkle:deltaFrom="7" length="763762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lGDCkSKoSfBuCTVfv4ExFOKaP1/s5DQSPlPHv0VQLmVuuP9SDyfyz6g09OhgX1COb3KyFHxhrmLN61EtSaD+BQ=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle8-6.delta" sparkle:deltaFrom="6" length="1054258" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VOlQMyUrqRHEMQI1lJcSfvQyNxx4BknbBB5QwY8J24o4pN+hLg3mcDH3EJ6z/p//CStFYwsc+TsUE1tmwGdECQ=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle8-5.delta" sparkle:deltaFrom="5" length="1085430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pywIdqGvznB4STt8kS8JQvsLAFnDXGn0mTmSuStKkKBRG+wjtKt9EwHaaiHMO0tQrA1o4foQozLlHsimSnpaDA=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle8-4.delta" sparkle:deltaFrom="4" length="1444238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3Wi9xTQUhKbeBWrQIUcfMmDgJqr43akLozF7brTRDfd7q3vKQSU74C0M+5B76MAcFjLe81UpSOALMLbc2p6NCg=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle8-3.delta" sparkle:deltaFrom="3" length="1451146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JGHG8B0Mn/XPIHHXyDBTfdQgXVUnPriXffArSGbKDw0+Sezicb/mzmE8zfEpoFL00j68RG9UZtbPyA+k8s5EAA=="/>
-            </sparkle:deltas>
-            <description><![CDATA[<ul>
-<li>HEVC, H.264 and ProRes video plays straight off your iPhone or iPad, whatever its size. Press Space: nothing is copied first, and the 2 GB limit is gone for a single .mov, .mp4 or .m4v that macOS can play.</li>
-<li>A large video that can’t be read right now says so, instead of “too large to preview”.</li>
-<li>Version numbers now start from 0.9 ahead of Shuttle’s 1.0 launch. This is newer than 1.0.6.</li>
-</ul>
-]]></description>
         </item>
     </channel>
 </rss>
