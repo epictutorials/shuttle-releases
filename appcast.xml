@@ -3,6 +3,33 @@
     <channel>
         <title>Shuttle</title>
         <item>
+            <title>0.9.12</title>
+            <pubDate>Mon, 07 Dec 2026 11:23:17 +1300</pubDate>
+            <sparkle:fullReleaseNotesLink>https://epicmedia.nz/shuttle/releases/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.9.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Copying photos and videos that are only in iCloud</h3>
+<ul>
+<li>Copying them to an external drive formatted as ExFAT, as many portable SSDs are, no longer stops with “Not enough space… Zero KB is free” when the drive has plenty of room. Shuttle now reads their free space correctly. APFS drives, and your Mac’s own disk, were never affected.</li>
+<li>While an item comes down from iCloud, the shuttle now shows how fast it’s downloading, instead of 0.0 MB/s the whole time. Under the speed it says “Downloading from iCloud”: nothing is copied to your Mac until the download finishes. iCloud sometimes waits a while before it starts sending, and the speed stays at 0 until it does.</li>
+<li>“Downloading from iCloud” now counts all the way from 0 to 100%. Before, it stopped at about 50% and then jumped to done.</li>
+</ul>
+<h3>Free version</h3>
+<ul>
+<li>Shuttle’s free version now includes 10 big transfers (files over 500 MB) instead of one. If you’ve already used yours, you have 9 more. Settings › Pro shows how many are left.</li>
+</ul>
+]]></description>
+            <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle-0.9.12-13.dmg" length="9881828" type="application/octet-stream" sparkle:edSignature="ZHWEPnA7/qh/OJ5cyfejoRCfvFJEYsHUInnfmtEDAA1rI5VVcsq5zEMKdKzfzOmaV/VHMkR80exGZCJUBimHDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle13-12.delta" sparkle:deltaFrom="12" length="887678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wcqn2dojXCOS2kZPtlZIBQZFvo0YwdxrAZpv1QWgAKnsrwVZwqxzoUq4xMPG/GjUwIH4fh4Nxs7mIKnrZE/qAw=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle13-11.delta" sparkle:deltaFrom="11" length="1086906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Va8JDRGnNmGLfBGBvcXmrvpfe5X/qT39KJTVdF+UMhI+riaJcD3GHl2jqNbxaFwx4SMZm/6FbBXlM7GxpTEMAQ=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle13-10.delta" sparkle:deltaFrom="10" length="1415402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+3sGh8ZlCx3XIdxJO7eGQSmMgeo29+OJPam/vW6tRvTeikH8+T0YgEf+f2QQWXyPaR7oIsadKSX12ITf77DfDA=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle13-9.delta" sparkle:deltaFrom="9" length="1786670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wUhbuBNouSF0eQsFy4nW4PFuiLAdI63vCwJEqZj2rZUZNYwiTJhEhJRfOaLHUnVw3T404d58IUI8OIMw6GauCQ=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle13-8.delta" sparkle:deltaFrom="8" length="2106730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gy3spr/TB8kOfLqQdo6RaG09vAuSoQMnsFvF3QNAL/NY3FSzfUpPmIdh8BPCOlQoDiAHRs4BvXUVDsad8fhDDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.11</title>
             <pubDate>Thu, 03 Dec 2026 18:34:56 +1300</pubDate>
             <sparkle:fullReleaseNotesLink>https://epicmedia.nz/shuttle/releases/</sparkle:fullReleaseNotesLink>
@@ -78,53 +105,6 @@
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle11-8.delta" sparkle:deltaFrom="8" length="1896086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5CuH1aL0FkeSexiU9/T88r8X8gqq4woaVxkjNW2fUUxvq3x7DSflmqGvHCgbK1jSxqrIeYXLIkVKLR8MXjkVBA=="/>
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle11-7.delta" sparkle:deltaFrom="7" length="2002438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZqOjgACqqdoq8DyQte2S9UvQjsIwtyJ0P5XrNab1NXAanlWQlCjkyypIUIHZY1rCovJWaxgmxQ1q9vIezkNNDw=="/>
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle11-6.delta" sparkle:deltaFrom="6" length="2153730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n6AlGRxMyi8V8zNjOvo5/nJocmgY7kQZRm/ObcrExTw8V5ZpwzYMKqVHOKq9M6dDgOzpwiUtW/apY7BmWQX2Cg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.9.9</title>
-            <pubDate>Mon, 30 Nov 2026 16:03:59 +1300</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>The shuttle</h3>
-<ul>
-<li>Choose Velocity or Patch in Settings › Shuttle, or turn it off. Patch’s three colourways are on its tile.</li>
-<li>If you never picked one before, the shuttle stays off, so nothing changes until you choose.</li>
-<li>While a copy runs and you’re in another app, the shuttle floats in a corner of the screen. Come back to Shuttle and it fades away. When the copy lands, it shows the landing for a few seconds, then goes by itself.</li>
-<li>Its close button hides it for that copy only. To bring it back, click Show Shuttle under the progress bar in Transfers, or choose View › Show Shuttle.</li>
-<li>One setting, “Float over other apps during a transfer”, replaces the old floating options. Console and Lanes are retired for now; if you used one, you’ll see Velocity.</li>
-</ul>
-<h3>Transfers</h3>
-<ul>
-<li>One summary at the top: where the files are going (“Carrying 8 files to this Mac”), sizes, time left, the current file and one progress bar. It stays the same size, so nothing jumps.</li>
-<li>Dragging several files to Finder is one transfer, not a card per file. Cards appear only for a second transfer, or when one needs you.</li>
-<li>One Files list under the summary, and one button: Stop, Stop All or Clear. Stop All stops only the transfers it asked about.</li>
-<li>Transfers no longer opens by itself, even when your device reconnects. A red dot on the Transfers button says when something needs a look; hover over it to see why.</li>
-<li>⌥⌘P shows and hides Transfers.</li>
-<li>Finished copies say “8 files landed” and “8.06 GB in 38 s”, with no speed afterwards.</li>
-<li>If a copy pauses while your device is still plugged in, Shuttle now carries on from where it stopped by itself, instead of waiting for a Resume that never appeared.</li>
-<li>Progress on the Dock icon now works with the shuttle off too.</li>
-</ul>
-<h3>Main window</h3>
-<ul>
-<li>One row at the bottom: the path on the left, the item count and your selection’s size on the right. Free space is in the device card.</li>
-<li>Your device’s storage has one name everywhere (“iPhone” or “iPad”), and the device card shows its system version.</li>
-<li>New Folder starts renaming straight away, in list and grid view.</li>
-<li>Copy to Mac has a new icon, and folder icons in the sidebar follow your accent colour.</li>
-</ul>
-<h3>Licence</h3>
-<ul>
-<li>Once Shuttle Pro is activated on a Mac, it stays Pro whenever the licence server can’t be reached. Only a clear answer that the licence is no longer valid turns it off.</li>
-<li>Pasting a licence key from the receipt email works even if extra characters came along with it, and a key that doesn’t look right now says so, instead of “Couldn’t reach the licence server”.</li>
-</ul>
-]]></description>
-            <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle-0.9.9-10.dmg" length="9481223" type="application/octet-stream" sparkle:edSignature="/zFoAXNiPWpT+QkctByJsX9QDuZDAZHesRtK81U9eT1RzDk0kAkeB+uRTKWeZEN5zLOqyMUMuCp03Z+i4rpcCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle10-9.delta" sparkle:deltaFrom="9" length="1151314" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GrJPIRd1FjPl5lvXyEDLY+XGhHjWMvjoeu7U8UeoD2gQy4060L9Io/jgNAi+5qzyYo6gSdznUnFT6xOpVdo7Dw=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle10-8.delta" sparkle:deltaFrom="8" length="1591370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j/YLwApOtalHmyMRiboiKIreliRuXm28ZWPq17B3rUGNezY18jmEH5H7XBy8ajZYZ39MNo814dS9OlrCPffzBA=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle10-7.delta" sparkle:deltaFrom="7" length="1712134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T4cvfyV5jZjm3TWJTS03wnFjz4KL/zME2pb83P4y9r60TOpzpHy+C7IbGZGB7BAS06v8sa/r+oPESAxrJBqACg=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle10-6.delta" sparkle:deltaFrom="6" length="1877874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eXIBJVcwEgvix9HAGq19z3mm7e7VhI8VM08zJIaYzW2gU+bwMDhr/mKzwu6vT1neoBqOgvW3Gv8DcfVgka4NDA=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle10-5.delta" sparkle:deltaFrom="5" length="1899894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xpNg2H6Ccq1MlRqI7ZAGzfNDaFRAz46KI/Gwh4aQuahVQGyYv8LGSBCIbxMadM/tTRfKmQ/E0uzN8mFikyX2DA=="/>
             </sparkle:deltas>
         </item>
     </channel>
