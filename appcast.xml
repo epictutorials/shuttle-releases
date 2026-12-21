@@ -3,6 +3,37 @@
     <channel>
         <title>Shuttle</title>
         <item>
+            <title>0.9.14</title>
+            <pubDate>Mon, 21 Dec 2026 14:58:48 +1300</pubDate>
+            <sparkle:fullReleaseNotesLink>https://epicmedia.nz/shuttle/releases/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.9.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Folders keep up with your iPhone</h3>
+<ul>
+<li>New: an open folder now updates by itself. Take a photo and it appears within a few seconds, already showing its picture. There’s no need to reload or plug the iPhone in again.</li>
+<li>Photos and videos you delete on the iPhone now leave Shuttle too, and are no longer copied. iOS keeps their files for up to 30 days in Recently Deleted, so Shuttle used to go on showing them. If you recover one on the iPhone, it comes back.</li>
+<li>A photo you’ve just taken keeps its place while iOS finishes processing it, instead of appearing twice or jumping around.</li>
+</ul>
+<h3>Previews</h3>
+<ul>
+<li>Large ProRAW photos (DNG), such as 48 MP ones, now show their thumbnail instead of a pink icon.</li>
+</ul>
+<h3>Transfers</h3>
+<ul>
+<li>Show Shuttle, Stop, Clear and the other text buttons in Transfers are now easy to read over a blue window or wallpaper.</li>
+</ul>
+]]></description>
+            <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle-0.9.14-15.dmg" length="10050497" type="application/octet-stream" sparkle:edSignature="08EypK352xEuwWsqosWJqFvLYynYokYSqfMRffsuAcAWgxadghNQHxdQtQdbtPlZrfOzRh3ItCpFA7YroBZ1Bg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle15-14.delta" sparkle:deltaFrom="14" length="1158590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LGwNAoZ0FCs6Z3F/4PKtwZUhQFVtawy7BFov6t/yfAvTsotHhFBrTRBtz6946/oAOUfFZjFza7M2HbMuQIxkDQ=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle15-13.delta" sparkle:deltaFrom="13" length="1179294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nJQ3GBlI6VPMc/4ViKPfvuFjI68qXdYg6scwa5yeRkMp7YBlJ6dIp5qDrOi+CQ630A827wP9AbOIb+DAMVS1Dg=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle15-12.delta" sparkle:deltaFrom="12" length="1317606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xDMPNcZlooOjbMzrOT+G7zd/zXK0/4dcA1AONqcjYyNdollm55TZ/Ro5ymaY8LAgml82wKvuMtsCKj9dVMpmDg=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle15-11.delta" sparkle:deltaFrom="11" length="1448650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s22rP+zZO1wW5MLUlycR72h922AtFmG6fwGAO2kOaeUr3+hC8XweircSq/khr5J3oPOnxgTO0erLUh0RY/7BDQ=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle15-10.delta" sparkle:deltaFrom="10" length="1699830" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6Z/psw6RVKDIkOh86U64LrQSNZ2nGDKWBluFfNrWpvK38UUuFcsMIOKKlHwVQv37otnn52E1tJlnne0MbmpTAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.13</title>
             <pubDate>Fri, 11 Dec 2026 08:08:10 +1300</pubDate>
             <sparkle:fullReleaseNotesLink>https://epicmedia.nz/shuttle/releases/</sparkle:fullReleaseNotesLink>
@@ -52,40 +83,6 @@
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle13-10.delta" sparkle:deltaFrom="10" length="1415402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+3sGh8ZlCx3XIdxJO7eGQSmMgeo29+OJPam/vW6tRvTeikH8+T0YgEf+f2QQWXyPaR7oIsadKSX12ITf77DfDA=="/>
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle13-9.delta" sparkle:deltaFrom="9" length="1786670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wUhbuBNouSF0eQsFy4nW4PFuiLAdI63vCwJEqZj2rZUZNYwiTJhEhJRfOaLHUnVw3T404d58IUI8OIMw6GauCQ=="/>
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle13-8.delta" sparkle:deltaFrom="8" length="2106730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gy3spr/TB8kOfLqQdo6RaG09vAuSoQMnsFvF3QNAL/NY3FSzfUpPmIdh8BPCOlQoDiAHRs4BvXUVDsad8fhDDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.9.11</title>
-            <pubDate>Thu, 03 Dec 2026 18:34:56 +1300</pubDate>
-            <sparkle:fullReleaseNotesLink>https://epicmedia.nz/shuttle/releases/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.9.11</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Photos that are only in iCloud</h3>
-<ul>
-<li>New: if your iPhone keeps originals in iCloud (Optimise iPhone Storage), they now appear in “Only in iCloud”, under DCIM and in the sidebar, and copy like any other file. Your Mac’s Photos library downloads them, so your Mac needs iCloud Photos turned on with the same Apple ID.</li>
-<li>The first time you open it, macOS asks whether Shuttle may use Photos. Shuttle never connects to iCloud itself and uploads nothing; Photos downloads the originals with your own Apple ID, and keeps them in your library as it does when you open a photo there.</li>
-<li>Shuttle checks there’s room before it starts, because Photos keeps its own copy as well as the one Shuttle saves. While an item comes down, Transfers says “Downloading from iCloud”.</li>
-<li>For a Live Photo, the still photo is copied.</li>
-</ul>
-<h3>Colour labels</h3>
-<ul>
-<li>New: colour files while you go through them, as you would in Finder. Right-click and click a colour, or press ⌃1 to ⌃7 (⌃0 clears). Click a colour again to take it off. File › Colour Label has the same choices.</li>
-<li>A coloured dot shows next to the name in list and grid views. Colours work everywhere, including your photos, because they’re kept on your Mac and nothing on the iPhone changes. They’re still there the next time you plug the iPhone in, and they follow files you rename or move in Shuttle.</li>
-<li>Files and folders you copy to your Mac arrive with the same colour tag in Finder.</li>
-</ul>
-<h3>Updates</h3>
-<ul>
-<li>The update window now has a Version History button, which shows the notes for every version.</li>
-</ul>
-]]></description>
-            <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle-0.9.11-12.dmg" length="9831858" type="application/octet-stream" sparkle:edSignature="SE67OMoJp+WAyi9dOfyxah+xK+20SgEL/RUNwmNLnJBY553uUldPNdk1qfJi3hqkR7lU/7OgFUJbFXdbZdF9Cw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle12-11.delta" sparkle:deltaFrom="11" length="885910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y+iZKLrS3NOzZiYr6QNWezFnT7WCOXP8cEPXvakQ5TP0l0MVNVLVKrEohg1APnqOFQ4rtghFVagv1iFZCDQQCw=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle12-10.delta" sparkle:deltaFrom="10" length="1267274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h9DsObzrT/QnzKklQOoMJMBqb9AnygpZ7tZ5kZFZwjE7b9sFzVrIDW08bIl/jkxwWyrSHq0UpMwJTUQg9dfpDA=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle12-9.delta" sparkle:deltaFrom="9" length="1656166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NsLjjPhGcU3zX70hz3qtJrKQG6itGPwCf8i5WkA8W3iCfsfXqLA1injchfnT8NLT4TNw6xZSxWaNqXbcF9o7AQ=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle12-8.delta" sparkle:deltaFrom="8" length="1992166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XQKQoarPWx7YWuwnCxhTDQjJ6VgcgdtkDaDxR06L1Yu2iSSbE0GSbCWA7kJh0wmnXfYy3/lvUlRciaE2CLHJDA=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle12-7.delta" sparkle:deltaFrom="7" length="2097702" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eTBLmKWl43NWbWFYeRiMmt9cvlgL+jyVp5pSdXpYlMDrJUGVL0xLmGoI1CXdvEWznrZuScL51Q3vf+GQaQy3Dg=="/>
             </sparkle:deltas>
         </item>
     </channel>
