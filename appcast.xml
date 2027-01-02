@@ -3,6 +3,43 @@
     <channel>
         <title>Shuttle</title>
         <item>
+            <title>0.9.16</title>
+            <pubDate>Sat, 02 Jan 2027 16:08:12 +1300</pubDate>
+            <sparkle:fullReleaseNotesLink>https://epicmedia.nz/shuttle/releases/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.9.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Know every copy is exact</h3>
+<ul>
+<li>New: Shuttle can compare checksums for copies in both directions, iPhone to Mac and Mac to iPhone. Choose how in Settings › Transfers, under Verify copies. Source reads each original twice. Source &amp; Destination also reads the copy back and compares it.</li>
+<li>Choose xxHash64, MD5, SHA-1 or C4. A file that fails its check isn’t kept, and is listed as failed.</li>
+<li>After a Source &amp; Destination copy to your Mac, Transfers says “Safe to erase” only if every file landed and matched. That’s still one copy, so make another before you erase anything.</li>
+<li>Checked copies take longer, because files are read more than once. Transfer, which compares sizes only, is still the fastest. If you had “Verify every copy” on, you’re now on Source &amp; Destination.</li>
+</ul>
+<h3>Hash lists and reports</h3>
+<ul>
+<li>New: Shuttle can add a media hash list to each folder you copy to your Mac, ready for a post house: ASC MHL, MHL 1.1 or both. Turn it on in Settings › Transfers, with Verify copies on Source or Source &amp; Destination.</li>
+<li>New: check a folder against its hash list at any time with File › Check Folder Against Hash List. It reads every listed file again and shows what matches, what changed and what’s missing. It needs no iPhone, changes nothing in the folder, and is free.</li>
+<li>New: save a PDF or CSV report of a copy, with every file and its checksum. Open Transfers and click Report.</li>
+</ul>
+<h3>Transfers</h3>
+<ul>
+<li>Replacing a file now checks the new copy before the old one goes.</li>
+<li>Resuming a checked copy to your Mac shows how far it’s got with checking what’s already there, and you can cancel it.</li>
+<li>The progress bar no longer stays on Shuttle’s icon after a copy is stopped or has failures.</li>
+<li>The number of files copied is now right after you stop a paused copy.</li>
+</ul>
+]]></description>
+            <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle-0.9.16-18.dmg" length="10824435" type="application/octet-stream" sparkle:edSignature="Cqe1Ne+uqSA4elR+fWaygb0W91r+jM3YicscVbxka5gRDOlkJXcnP8om0ac+jAbH4Ey/v/Ag+BC163FVnLTlCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle18-17.delta" sparkle:deltaFrom="17" length="1768582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X4wTryp3aPx7RbtFBTxbOcAxmE2mNCSxt/OHx3eTVC+yHjW3DKrhAje9P4+xRRc4KDGlWSL2PkMONadtuwBPCA=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle18-15.delta" sparkle:deltaFrom="15" length="2033090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tgXKp2pcP3WmXO+WKkkiPgPjYz0iMst7l59WngwpL1FK/l2/vTu1ed3Pc7BeigUjA10MwAnZdTRV1A9Mw4/QCQ=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle18-14.delta" sparkle:deltaFrom="14" length="2301202" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2zqENgwigJmhWOsdJWaKxnKRWXsDcowbZ3eMdY+eMjkYWtacpYntFuVg8vyXgTG0IeKBVVVyVLhOvlcftF6gAw=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle18-13.delta" sparkle:deltaFrom="13" length="2309602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mo5x+AjdyOXUV1unbcAM2IsVJReH1T2iYMhBr1tjMZkkyVeB6iDIk3frJxskzw5pKGZq8gS4PzBPcxu6nyb0AA=="/>
+                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle18-12.delta" sparkle:deltaFrom="12" length="2393562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="G/gXs6EQ8GxvvXKr792Bsq2cRzBuoVJ8AEjPUhrsRZXI2V5Wgv/N074G61QrpKKU12ZkkgZJ/5BhDM73PSZCBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.15</title>
             <pubDate>Thu, 31 Dec 2026 09:16:05 +1300</pubDate>
             <sparkle:fullReleaseNotesLink>https://epicmedia.nz/shuttle/releases/</sparkle:fullReleaseNotesLink>
@@ -64,31 +101,6 @@
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle15-12.delta" sparkle:deltaFrom="12" length="1317606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xDMPNcZlooOjbMzrOT+G7zd/zXK0/4dcA1AONqcjYyNdollm55TZ/Ro5ymaY8LAgml82wKvuMtsCKj9dVMpmDg=="/>
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle15-11.delta" sparkle:deltaFrom="11" length="1448650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s22rP+zZO1wW5MLUlycR72h922AtFmG6fwGAO2kOaeUr3+hC8XweircSq/khr5J3oPOnxgTO0erLUh0RY/7BDQ=="/>
                 <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle15-10.delta" sparkle:deltaFrom="10" length="1699830" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6Z/psw6RVKDIkOh86U64LrQSNZ2nGDKWBluFfNrWpvK38UUuFcsMIOKKlHwVQv37otnn52E1tJlnne0MbmpTAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.9.13</title>
-            <pubDate>Fri, 11 Dec 2026 08:08:10 +1300</pubDate>
-            <sparkle:fullReleaseNotesLink>https://epicmedia.nz/shuttle/releases/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.9.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Previews</h3>
-<ul>
-<li>Moving from clip to clip in the player no longer sometimes leaves a ProRes RAW clip on “Loading…” while its sound plays. The picture now appears with the sound.</li>
-</ul>
-<h3>Shuttle Pro</h3>
-<ul>
-<li>Shuttle Pro is now US$19.99, and US$12.99 until 15 January 2027 for the launch. The Buy Pro button no longer shows a price: the buy page and checkout show the current one.</li>
-</ul>
-]]></description>
-            <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle-0.9.13-14.dmg" length="9884333" type="application/octet-stream" sparkle:edSignature="F9lEuLe2BLcuoNXFX2Jc/1GUNC6GpehH4uFikFyTkdf+tuaYwoy8/XjGJnevRfjZh780xlrH+vEqtGoj1V34Bw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle14-13.delta" sparkle:deltaFrom="13" length="513530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pmvFxhW8GCzEJX8a2Ro2pa3nhIYZnfQ37PCvG/caq6EmLdX6ujYtTjWIiCFh2GVnEK06SwdC/2PhG4YxYbXaCw=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle14-12.delta" sparkle:deltaFrom="12" length="913366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q9oM8mYsGAlxRTp6g1LlfIfimlLOpTWkGvMTm+xs01wBk3hc3N/Il/uxUOzTyyoHKSWnXsolGcy4w+NB+TgOBQ=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle14-11.delta" sparkle:deltaFrom="11" length="1101506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sCCsontJK4Kfuy8fgkfMOPCaUxymgjc04ZqbkIUVeF3kaK9uiJNcWb5GN4zoePmXRScpEjRvCxZUL1O8BPJJAg=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle14-10.delta" sparkle:deltaFrom="10" length="1430378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8n2Pcp4LEJuqEtR5r7HycFtafQ0bivp1MNwE+MCsnl+mOT/3Fg28jpYr9XDemLrX8I28l7UTCKpakRK2DaKRDQ=="/>
-                <enclosure url="https://epictutorials.github.io/shuttle-releases/Shuttle14-9.delta" sparkle:deltaFrom="9" length="1804706" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6f8sdiyoM8qgunRUw63mWGEgyX7d3jveFDJsfHx5aU8KkT3dGeIEJ8Eh3n12W6GYL8fFeFBopguOuTTBNoyiCg=="/>
             </sparkle:deltas>
         </item>
     </channel>
